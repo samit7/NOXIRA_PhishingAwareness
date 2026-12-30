@@ -6,7 +6,7 @@ This project analyzes five common phishing and smishing (SMS/RCS and WhatsApp) s
 - **Privacy & Safety Note:** All 5 samples are simulated educational examples. Personal details (sender names, email addresses, mobile numbers, browser tabs, and profile images) have been redacted, and suspicious URLs are documented as defanged/non-clickable text.
 
 ## 2. Awareness Poster
-![Phishing Awareness Poster](phishing_awareness_poster.jpg)
+![Phishing Awareness Poster](https://github.com/samit7/NOXIRA_PhishingAwareness/blob/main/NOXIRA_PishingAwarenessPoster.png)
 
 - **Title:** *DON'T GET HOOKED! — Spot the Phish Before You Click*
 - **Highlights:** 5 core red flags (*Fake sender address, Fake urgency, Suspicious links, OTP / password demand, Spelling mistakes*) paired with a 4-step safety checklist (*Pause & think, Verify directly, Turn on 2FA, Report & delete*).
